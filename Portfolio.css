@@ -50,15 +50,23 @@ body {
 #header {
     position: relative;
     width: 100%;
-    min-height: 100vh;
-    min-height: 100svh;
-    padding-bottom: 40px;          /* content never touches the bottom edge */
-    background-image: url("Images/MainB.png");
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
+    padding-top: 40px;
+    padding-bottom: clamp(60px, 10vw, 140px);
+    background-color: #000;          /* no more background-image */
 }
 
+.header-text {
+    width: calc(100% - 36px);
+    margin: clamp(20px, 4vw, 60px) auto 0;   /* back to a small margin */
+    text-align: center;
+}
+
+.hero-symbol {
+    width: clamp(130px, 15vw, 220px);
+    aspect-ratio: 1 / 1;
+    margin: 0 auto 10px;
+    background: url("Images/MainB.png") center / 500% no-repeat;  /* zooms into the symbol */
+}
 nav {
     display: flex;
     justify-content: space-between; /* logo left, menu right */
